@@ -1,0 +1,17 @@
+# Generated workflow outputs
+top_wallets.txt
+top_wallets*.txt
+positions.json
+positions*.json
+sentiment.json
+winners_vs_losers.json
+output/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# OS
+.DS_Store
